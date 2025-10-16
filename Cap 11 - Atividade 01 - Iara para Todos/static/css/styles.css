@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #220202;
+    }
+body {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-color: #ffffff;
+    color: #ff0404;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #ffffff;
+    color: #fff;
+    text-align: center;
+    padding: 1em 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav a {
+    color: #000000;
+    text-decoration: none;
+}
+
+
+.card {
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px;
+    width: 250px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+.btn-comprar, .btn-enviar {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: large;
+}
+
+.btn-comprar:hover, .btn-enviar:hover {
+    background-color: #00f853;
+    font-size: medium;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+input {
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+#mensagem {
+    text-align: center;
+    font-weight: bold;
+}
+
+
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+div a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 1.2rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+div a:hover {
+    background-color: #f1043fff;
+}
+div h1 {
+    color: rgb(255, 0, 0);
+    text-decoration: none;
+    font-size: 2rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 2rem;
+}
+
+
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit:fill;
+    border-radius: 5px;
+}
+
+.card h2 {
+    font-size: 1.5rem;
+    margin: 2rem;
+    padding: 0;
+    color:#ee0000;
+    }   
+
+
+.card p {
+    font-size: 1rem;
+    color: #000000;
+    margin-bottom: 1rem;
+}
+
+.card a {
+    background-color: #1e1e1e;
+    color: rgb(255, 255, 255);
+    padding: 0.6rem 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+}
+
+.card a:hover {
+    background-color: #2600ff;
+}
+
+
+@media (max-width: 768px) {
+    .card-container {
+        justify-content: space-between;
+    }
+
+    .card {
+        width: 45%;
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        width: 100%;
+    }
+}
+
+
+label {
+    font-weight: bold;
+}
+
+
+button {
+    background-color: #007bff;
+    color: rgb(243, 0, 0);
+    padding: 0.6em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.mensagens .success {
+    color: green;
+}
+
+.mensagens .error {
+    color: red;
+}
+#titulo-cadastro {
+    color: #0a0000;
+    text-align: center;
+    margin: auto;
+    padding: 10PX;
+    font-size: 35PX;
+}   
+#RM {
+    padding: 10px;
+    font-size: large;
+}

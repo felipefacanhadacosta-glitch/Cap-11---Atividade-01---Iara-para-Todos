@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Jogos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <header role="banner">
+        <h1>Loja de Jogos</h1>
+        <nav aria-label="Menu principal">
+            <ul>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo-principal" role="main">
+        <section id="jogos" class="card-container" aria-labelledby="titulo-jogos">
+            <h2 id="titulo-jogos">Jogos em Destaque</h2>
+
+            <article class="card">
+                <img src="{{ url_for('static', filename='Imagens/Jogo 1 - HorizonChaseTurbo.webp') }}" alt="Capa do jogo Horizon Chase Turbo: corrida arcade retrô.">
+                <h3>Horizon Chase</h3>
+                <p>Um jogo de corrida arcade retrô com visuais vibrantes e jogabilidade rápida.</p>
+                <a href="#" class="btn-comprar" aria-label="Comprar o jogo Horizon Chase">Comprar</a>
+            </article>
+
+            <article class="card">
+                <img src="{{ url_for('static', filename='Imagens/Jogo 2 - Dandara.jpg') }}" alt="Capa do jogo Dandara: ação e plataforma 2D.">
+                <h3>Dandara</h3>
+                <p>Dandara é um jogo de ação e plataforma 2D com exploração e desafios em um mundo surreal.</p>
+                <a href="#" aria-label="Comprar o jogo Dandara">Comprar</a>
+            </article>
+
+            <article class="card">
+                <img src="{{ url_for('static', filename='Imagens/Jogo 3 - Chroma Squad.jpg') }}" alt="Capa do jogo Chroma Squad: RPG tático.">
+                <h3>Chroma Squad</h3>
+                <p>RPG tático onde você gerencia um estúdio e controla heróis inspirados em séries de tokusatsu.</p>
+                <a href="#" aria-label="Comprar o jogo Chroma Squad">Comprar</a>
+            </article>
+
+            <article class="card">
+                <img src="{{ url_for('static', filename='Imagens/Jogo 4 - Fobia - ST.webp') }}" alt="Capa do jogo Fobia - St. Dinfna Hotel: terror em primeira pessoa.">
+                <h3>Fobia - St. Dinfna Hotel</h3>
+                <p>Jogo de terror em primeira pessoa com puzzles e mistérios sobrenaturais.</p>
+                <a href="#" aria-label="Comprar o jogo Fobia - St. Dinfna Hotel">Comprar</a>
+            </article>
+
+            <article class="card">
+                <img src="{{ url_for('static', filename='Imagens/Jogo 5 - A lenda do herói.jpg') }}" alt="Capa do jogo A Lenda do Herói: plataforma 2D com trilha sonora cantada.">
+                <h3>A Lenda do Herói</h3>
+                <p>Jogo de plataforma 2D com trilha sonora cantada que narra as ações do jogador.</p>
+                <a href="#" aria-label="Comprar o jogo A Lenda do Herói">Comprar</a>
+            </article>
+
+            <article class="card">
+                <img src="{{ url_for('static', filename='Imagens/Jogo 6 - No place for bravery.jpg') }}" alt="Capa do jogo No Place for Bravery: RPG de ação 2D.">
+                <h3>No Place for Bravery</h3>
+                <p>RPG de ação 2D com combate brutal e narrativa emocionante.</p>
+                <a href="#" aria-label="Comprar o jogo No Place for Bravery">Comprar</a>
+            </article>
+        </section>
+
+        <section id="cadastro" aria-labelledby="titulo-cadastro">
+            <h2 id="titulo-cadastro">Cadastro de Usuário</h2>
+            <form id="form-cadastro" method="POST" action="/cadastro">
+                <label for="nome">Nome completo:</label>
+                <input type="text" id="nome" name="nome" required autocomplete="name" aria-required="true">
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required autocomplete="email" aria-required="true">
+
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" name="senha" required minlength="6" autocomplete="new-password" aria-required="true" aria-describedby="dica-senha">
+                <small id="dica-senha" class="dica-acessibilidade" style="display: block; margin-bottom: 10px;">A senha deve ter no mínimo 6 caracteres.</small>
+
+                <label for="confirmar-senha">Confirmar senha:</label>
+                <input type="password" id="confirmar-senha" name="confirmar-senha" required minlength="6" autocomplete="new-password" aria-required="true">
+
+                <button type="submit" class="btn-enviar">Cadastrar</button>
+            </form>
+            <p id="mensagem" role="alert" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p id="RM">Felipe Façanha da Costa RM 56789</p>
+        <p><a href="#conteudo-principal" aria-label="Voltar para o conteúdo principal da página">Voltar ao topo</a></p>
+    </footer>
+
+    </body>
+</html>
